@@ -3,32 +3,6 @@ import './Contact.css'
 const YOUR_PUBLIC_KEY = "T5mZ5CTGRCIPLuvDW";
 const YOUR_SERVICE_ID= "service_frkv4qa"
 
-// function Contact() {
-//   return (
-//     <div>
-//         <h1>Contact Me</h1>
-//         <div className='contact'>
-//             <div className='items'>
-//                 <label className='Name'> Name </label>
-//                 <input className='name' placeholder='Enter your Name'></input>
-//             </div>
-//             <div className='items'>
-//                 <label className='email'> Email Address </label>
-//                 <input className='email' placeholder='enter your emailID'></input>
-//             </div>
-//             <div className='items'>
-//                 <label className='message'> Send your Message </label>
-//                 <input className='message' placeholder='Enter your message'></input>
-//             </div>
-//             <button type="submit">Send Message</button>
-//         </div>
-        
-//     </div>
-
-//   )
-// }
-
-
 
 const Contact = () => {
   // State to manage form inputs
@@ -37,6 +11,7 @@ const Contact = () => {
     email: '',
     feedback: '',
   });
+
 
   // State to handle the form submission status
   const [status, setStatus] = useState({
@@ -50,9 +25,9 @@ const Contact = () => {
     const script = document.createElement('script');
     script.src = "https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js";
     script.onload = () => {
-      // Initialize EmailJS after the script has loaded
+    
       if (window.emailjs) {
-        // IMPORTANT: Replace this placeholder with your actual Public Key from EmailJS
+       
         window.emailjs.init("YOUR_PUBLIC_KEY");
       }
     };
@@ -66,9 +41,11 @@ const Contact = () => {
   const handleChange = (e) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
+//   console.log(formData);
 
   const validateForm = () => {
     const { name, email, feedback } = formData;
+    console.log(name);
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     if (!name || !email || !feedback) {
       setStatus({ submitting: false, message: 'Please fill in all fields.', success: false });
@@ -91,16 +68,18 @@ const Contact = () => {
 
     setStatus({ submitting: true, message: '', success: false });
 
-    // IMPORTANT: Make sure your Service ID and Template ID match your EmailJS setup
+   
     const serviceId = YOUR_SERVICE_ID; 
     const templateId = "template_h2x97yi"; 
     const publicKey = YOUR_PUBLIC_KEY;
 
     const templateParams = {
-      from_name: `${formData.name} (${formData.email})`,
-      to_name: "Recipient Name", // Replace with the name you want in the email
+      from_name: `${formData.name}`,
+      to_name: "Manisha", 
+      email:`${formData.email}`,
       feedback: formData.feedback,
     };
+    console.log(templateParams);
 
     try {
       const response = await window.emailjs.send(serviceId, templateId, templateParams, publicKey);

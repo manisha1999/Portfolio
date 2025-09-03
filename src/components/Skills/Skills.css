@@ -1,0 +1,84 @@
+/* Container for the entire skills section */
+.skill {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+  }
+  
+  /* Style for each skill card */
+  .skill_card {
+    flex: 1;
+    min-width: 250px;
+    max-width: 300px;
+    margin: 10px;
+    display: flex;
+    justify-content: center;
+  }
+  
+  /* Ensuring all cards have the same height */
+  .MuiCard-root {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 270px; /* Set a fixed height for each card */
+  }
+  
+  /* Typography and content adjustments */
+  .MuiCardContent-root {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+  }
+  
+  ul {
+    padding-left: 0;
+    list-style-type: none; /* Remove bullets from lists */
+  }
+  
+  li {
+    margin-bottom: 10px;
+  }
+  
+  /* Skills data layout */
+  .skills_data {
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .skills_content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+  }
+  
+  /* Responsive behavior */
+  @media (max-width: 768px) {
+    .skill {
+      flex-direction: column;
+      align-items: center;
+    }
+    
+    .skill_card {
+      max-width: 90%;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .skill_card {
+      max-width: 100%;
+    }
+  
+    .skills_data {
+      flex-direction: column;
+    }
+  
+    .skills_content {
+      width: 100%;
+      align-items: flex-start;
+    }
+  }
+  

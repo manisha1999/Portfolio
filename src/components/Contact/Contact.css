@@ -1,0 +1,96 @@
+input{
+    width: 200px;
+    height: 30px;
+    border : 1px solid black;
+}
+.contact{
+    display: flex;
+    flex-direction: column;
+}
+.items{
+    margin : 10px;
+}
+
+/* Contact.css */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-top: 20px;
+}
+
+/* Contact form container */
+.contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    padding: 20px;
+    max-width: 600px; /* Maximum width for larger screens */
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Items inside the form */
+.items {
+    width: 100%;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Labels for input fields */
+.items label {
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+/* Input fields styling */
+.items input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Styling for larger devices */
+@media (min-width: 768px) {
+    .contact {
+        max-width: 50%;
+        padding: 30px;
+    }
+
+    .items input {
+        font-size: 1.1rem;
+        padding: 12px;
+    }
+}
+
+/* Styling for smaller devices */
+@media (max-width: 768px) {
+    .contact {
+        width: 90%;
+        padding: 15px;
+    }
+
+    .items input {
+        font-size: 1rem;
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+}
+

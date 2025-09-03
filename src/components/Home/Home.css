@@ -1,0 +1,134 @@
+/* General container style */
+section {
+    
+    /* margin: 20px 0; Add margin to create space between sections */
+    box-sizing: border-box; /* Ensure padding doesn't affect the element's width */
+    
+  }
+
+  
+  /* Navbar container */
+  .Navbar {
+    position: fixed; /* Fix navbar at the top */
+    top: 0;
+    width: 100%; /* Make the navbar full width */
+    z-index: 1000; /* Ensure it's always on top */
+  }
+  
+
+  
+  
+.homeItems
+{
+    display: flex;
+   margin: 50px;
+    flex-direction: row;
+}
+#about{
+  height:300px;
+  margin:50px
+}
+#experience,#projects, #contact{
+height:500px;
+}
+
+#footer{
+  height:100px;
+  width: 100%;
+}
+
+
+@media (min-width: 768px) and (max-width: 890px) {
+  #about {
+      margin-top: 100px;
+      height: 200px;
+  }
+
+  #experience, #contact {
+      height: 500px;
+  }
+
+  #projects {
+      height: 1600px;
+  }
+
+  #skills {
+      height: 1500px;
+  }
+}
+
+/* Responsive Design for Large Screens */
+@media (min-width: 1200px) {
+  /* Increase heights slightly for large screens */
+  #about {
+      height: 350px;
+  }
+
+  #skills {
+      height: 400px;
+  }
+
+  #experience, #contact {
+      height: 550px;
+  }
+
+  #projects {
+      height: 550px;
+  }
+}
+
+/* Adjustments for Screens Below 1220px */
+@media (max-width: 1220px) {
+  #about {
+      height: 350px;
+  }
+
+  #skills {
+      height: 400px;
+  }
+
+  #experience, #contact {
+      height: 550px;
+  }
+
+  #projects {
+      height: 1100px;
+  }
+
+  /* Stack home items vertically for smaller screens */
+  .homeItems {
+      flex-direction: column;
+      margin: 20px;
+  }
+}
+
+/* Mobile-First Design (Small Screens) */
+@media (max-width: 768px) {
+  /* Stack home items vertically */
+  .homeItems {
+      flex-direction: column;
+      margin: 20px;
+  }
+
+  #about{
+    margin-top: 120px;
+    height: 250px;
+    /* margin-top: 30px; */
+  }
+   #experience, #projects, #skills, #contact {
+      height: auto; /* Allow flexible heights for smaller screens */
+      margin: 20px 0;
+  }
+
+  /* Navbar adjustments for mobile */
+  .Navbar {
+      padding: 15px;
+      background-color: #222;
+  }
+
+  /* Adjust footer for mobile */
+  #footer {
+      height: auto;
+      padding: 20px;
+  }
+}

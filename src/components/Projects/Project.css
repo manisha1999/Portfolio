@@ -1,0 +1,98 @@
+/* Project.css */
+
+h2 {
+    text-align: center;
+    margin-top: 20px;
+    color: #333;
+    
+}
+
+.cardItems {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+/* Flex container to hold all the cards */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Card styling */
+.card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    height: 400px; /* Fixed height for the card */
+    padding: 20px;
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    overflow: hidden; /* Hide anything that goes outside the card */
+}
+
+/* Scrollable content area within the card */
+.card ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    overflow-y: auto; /* Enables vertical scrolling */
+    max-height: 200px; /* Fixed height for the scrollable area */
+    width: 100%; /* Ensures the scroll area takes up the full width */
+}
+
+/* List items inside the card */
+.card ul li {
+    margin-bottom: 10px;
+    color: #555;
+}
+
+/* Card title */
+.card h1 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: #444;
+    height: 90px;
+    text-align: center;
+}
+
+p{
+    align-content: center;
+}
+/* Button styling */
+button {
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    align-self: center; 
+    text-align: center;
+    height: 35px;
+    width : 200px;
+    
+}
+
+/* Hover effect for the button */
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Responsive design - ensures proper alignment on larger screens */
+@media (min-width: 768px) {
+    .container {
+        flex-direction: row;
+        justify-content: space-evenly;
+    }
+}
